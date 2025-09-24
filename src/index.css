@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Diwali-themed design system */
+    --background: 15 8% 6%;
+    --foreground: 45 100% 95%;
+
+    --card: 20 14% 8%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 20 14% 8%;
+    --popover-foreground: 45 100% 95%;
+
+    /* Diwali Festival Colors */
+    --primary: 35 91% 56%; /* Rich Gold */
+    --primary-foreground: 15 8% 6%;
+
+    --secondary: 14 90% 53%; /* Warm Orange */
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 20 14% 12%;
+    --muted-foreground: 45 50% 70%;
+
+    --accent: 350 84% 60%; /* Deep Red/Pink */
+    --accent-foreground: 45 100% 95%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 45 100% 95%;
+
+    --border: 20 14% 15%;
+    --input: 20 14% 12%;
+    --ring: 35 91% 56%;
+
+    /* Diwali-specific colors */
+    --diwali-gold: 45 96% 53%;
+    --diwali-orange: 25 95% 53%;
+    --diwali-red: 350 84% 60%;
+    --diwali-purple: 280 87% 65%;
+    --diwali-yellow: 50 100% 65%;
+
+    /* Gradients */
+    --gradient-festive: linear-gradient(135deg, hsl(var(--diwali-gold)), hsl(var(--diwali-orange)));
+    --gradient-warm: linear-gradient(180deg, hsl(var(--diwali-orange)), hsl(var(--diwali-red)));
+    --gradient-glow: linear-gradient(45deg, hsl(var(--diwali-yellow)), hsl(var(--diwali-gold)));
+
+    /* Effects */
+    --shadow-glow: 0 0 30px hsl(var(--diwali-gold) / 0.3);
+    --shadow-warm: 0 8px 32px hsl(var(--diwali-orange) / 0.2);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Enhanced dark theme for Diwali */
+    --background: 15 8% 6%;
+    --foreground: 45 100% 95%;
+
+    --card: 20 14% 8%;
+    --card-foreground: 45 100% 95%;
+
+    --popover: 20 14% 8%;
+    --popover-foreground: 45 100% 95%;
+
+    --primary: 35 91% 56%;
+    --primary-foreground: 15 8% 6%;
+
+    --secondary: 14 90% 53%;
+    --secondary-foreground: 45 100% 95%;
+
+    --muted: 20 14% 12%;
+    --muted-foreground: 45 50% 70%;
+
+    --accent: 350 84% 60%;
+    --accent-foreground: 45 100% 95%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 45 100% 95%;
+
+    --border: 20 14% 15%;
+    --input: 20 14% 12%;
+    --ring: 35 91% 56%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
